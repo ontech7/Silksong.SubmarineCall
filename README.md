@@ -2,13 +2,17 @@
 
 A Hollow Knight: Silksong mod for the Sea of Sorrow DLC.
 
-The Beastling Call, which summons the beastlings to take you to the Bell Beast,
-normally doesn't work on the islands. With this mod it does: instead of the beastlings, a few little
-submarines dig out of the ground and take Hornet back to the submarine, wherever
-it is docked. From there you can travel as usual.
+**Download: [Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/1539)**
+
+![Little submarines carry Hornet back to the submarine](media/preview.gif)
+
+The Beastling Call doesn't work on the Sea of Sorrow islands. With this mod it
+does: instead of the beastlings, a few little submarines dig out of the ground
+and take Hornet back to the submarine, wherever it is docked. From there you
+travel as usual.
 
 - Works on every island and on the Pharloom Bay pier.
-- On the main map nothing changes: the beastlings take you to the Bell Beast.
+- On the main map nothing changes: the beastlings still take you to the Bell Beast.
 - Before you unlock the submarine, the call stays blocked on the islands, same
   as the base game.
 - The game's own rules still apply: no call during cutscenes or in places
@@ -22,12 +26,18 @@ it is docked. From there you can travel as usual.
 ## Installation
 
 1. Install BepInEx 5 in the game folder and start the game once.
-2. Extract the release zip into the game folder. You should end up with
+2. Download the mod from [Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/1539/?tab=files)
+   and extract the zip into the game folder, so you get
    `Hollow Knight Silksong/BepInEx/plugins/SubmarineCall/SubmarineCall.dll`.
+3. Start the game from Steam as usual. No launcher is needed.
 
-Mod managers that support BepInEx install it the same way.
+Vortex installs it the same way through the "Mod manager download" button.
 
+Can be added or removed at any time: it doesn't write anything into your save.
 To uninstall, delete `BepInEx/plugins/SubmarineCall`.
+
+Built for game version 1.1 with the Sea of Sorrow DLC. A game update that
+changes the Beastling Call may need a new version of the mod.
 
 ## Configuration
 
@@ -85,10 +95,16 @@ The beastling sprites live in a tk2d atlas shared with some of Hornet's frames.
 On the islands the mod swaps in a copy of that atlas where only the beastling
 frames are redrawn, and puts the original back on the main map.
 
+## Credits
+
+- Team Cherry, Hollow Knight: Silksong. The submarine sprites are based on the
+  original beastling animation.
+- The code and the submarine sprites were made with the help of generative AI
+  tools, as declared on the Nexus Mods page.
+
 ## License
 
 Code: MIT, see [LICENSE](LICENSE).
 
 Hollow Knight: Silksong and its art belong to Team Cherry. The submarine
-sprite sheet is fan art based on the game's beastling animation and is not
-covered by the MIT license.
+sprite sheet is fan art and is not covered by the MIT license.
