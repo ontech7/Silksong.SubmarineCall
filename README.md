@@ -4,15 +4,19 @@ A Hollow Knight: Silksong mod for the Sea of Sorrow DLC.
 
 **Download: [Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/1539)**
 
-![Little submarines carry Hornet back to the submarine](media/preview.gif)
+![The beastlings in their submarine look carry Hornet back to the submarine](media/preview.gif)
 
 The Beastling Call doesn't work on the Sea of Sorrow islands. With this mod it
-does: instead of the beastlings, a few little submarines dig out of the ground
-and take Hornet back to the submarine, wherever it is docked. From there you
-travel as usual.
+does: the beastlings dig out of the ground as usual, but here they look like
+little submarines, as if they were wearing diving suits. They take Hornet back
+to the submarine, wherever it is docked. From there you travel as usual.
 
 - Works on every island and on the Pharloom Bay pier.
-- On the main map nothing changes: the beastlings still take you to the Bell Beast.
+- The little submarines are a reskin of the regular beastlings: same animation,
+  new look. The sprites are built into the DLL, so you won't find any image
+  files in the zip.
+- On the main map nothing changes: the beastlings keep their normal look and
+  still take you to the Bell Beast.
 - Before you unlock the submarine, the call stays blocked on the islands, same
   as the base game.
 - The game's own rules still apply: no call during cutscenes or in places
